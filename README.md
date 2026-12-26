@@ -31,4 +31,4 @@ B.Tech CSE graduate (2026) with hands-on project experience in Data Analytics an
 ### 🤝 Connect With Me
 - **LinkedIn:** [Ravi Teja](https://www.linkedin.com/in/ravi-teja45/)
 - **GitHub:** [RaviTejaG45](https://github.com/RaviTejaG45)
-- **Email:** ravitejaff005@gmail.com
+- **Email:** gatlaraviteja5@gmail.com

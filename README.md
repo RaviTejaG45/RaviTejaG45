@@ -14,7 +14,7 @@ B.Tech CSE graduate (2026) with hands-on project experience in Data Analytics an
 ### 📊 Featured Projects
 - [Indian E-Commerce Sales & Customer Analytics (SQL)](https://github.com/RaviTejaG45/ecommerce-sql-analysis)
 - [Indian E-Commerce Power BI Dashboard](https://github.com/RaviTejaG45/Indian-Ecommerce-PowerBi-Dashboard)
-- [IPL Data Analysis](https://github.com/RaviTejaG45)
+- [IPL Data Analysis](https://github.com/RaviTejaG45/IPL-Data-Analysis) (Python, PostgreSQL, Power BI)
 - [Vrinda Store Excel Dashboard](https://github.com/RaviTejaG45/Vrinda-Store-Excel-Dashboard)
 
 ### 📜 Certifications

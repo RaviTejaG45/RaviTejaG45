@@ -1,8 +1,8 @@
 # Hi, I'm Ravi Teja 👋
 
-### B.Tech CSE Graduate | Aspiring Data Analyst | Business Intelligence Enthusiast
+### Data Analyst | SQL · Power BI · Python · Excel | Business Intelligence Enthusiast
 
-I'm a Computer Science graduate passionate about Data Analytics and Business Intelligence. I enjoy analyzing data, discovering insights, and building interactive dashboards to support data-driven decision-making.
+B.Tech CSE graduate (2026) with hands-on project experience in Data Analytics and Business Intelligence. I use SQL, Python, Excel, and Power BI to analyze data, identify trends, and build interactive dashboards that support data-driven decision-making. Currently seeking entry-level Data Analyst and BI opportunities.
 
 ### 🛠️ Technical Skills
 - **Languages:** Python, SQL
